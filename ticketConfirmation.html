@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="source/logo-blue-dark-fav.png">
+  <title>CINEMA+ | Підтвердження замовлення</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GzZg2j8bG6D0bABMZOcbao6cQr+HR/0fJsc6HUO4A5OWLxN8A7UxCmgQUWv4mmKF" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar-custom">
+      <a href="index.html" class="navbar-brand">
+        <img src="source/logo-nav.png" alt="CINEMA+ logo" class="navbar-logo">
+      </a>
+
+      <div class="navbar-center">
+        <a href="index.html">У КІНО</a>
+        <a href="#">СЕАНСИ</a>
+        <a href="#">СКОРО</a>
+      </div>
+
+      <div class="navbar-right desktop-nav">
+        <a href="#">24487 БОНУСІВ</a>
+        <a href="profilePage.html">КАБІНЕТ</a>
+        <a href="indexGuest.html" class="logout-link">ВИЙТИ</a>
+      </div>
+
+      <button class="navbar-burger" id="navbarBurger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" type="button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="#">У КІНО</a>
+      <a href="#">СЕАНСИ</a>
+      <a href="#">СКОРО</a>
+      <a href="#">24487 БОНУСІВ</a>
+      <a href="profilePage.html">КАБІНЕТ</a>
+      <a href="indexGuest.html" class="logout-link">ВИЙТИ</a>
+    </div>
+  </header>
+
+  <main class="ticket-confirmation-page">
+    <section class="ticket-confirmation-page__container" aria-labelledby="ticket-confirmation-heading">
+      <div class="ticket-confirmation-page__layout">
+        <div class="ticket-confirmation-page__left">
+          <article class="ticket-card" aria-label="Квиток на сеанс">
+            <div class="ticket-card__header">
+              <div class="ticket-card__poster">
+                <img src="source/images.jpeg" alt="ДЮНА: ЧАСТИНА ТРЕТЯ (2026) poster">
+              </div>
+
+              <div class="ticket-card__movie-info">
+                <h2 class="ticket-card__title">ДЮНА: ЧАСТИНА ТРЕТЯ (2026)</h2>
+
+                <div class="ticket-card__meta">
+                  <p>160 хв.</p>
+                  <p>Sci-fi/Adventure</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="ticket-card__info-grid">
+              <div class="ticket-card__info-block">
+                <span class="ticket-card__icon" aria-hidden="true"><i class="fa-regular fa-calendar"></i></span>
+                <div>
+                  <p>15.04.2026</p>
+                  <p>13:15</p>
+                </div>
+              </div>
+
+              <div class="ticket-card__info-block">
+                <span class="ticket-card__icon" aria-hidden="true"><i class="fa-solid fa-chair"></i></span>
+                <div>
+                  <p>РЯД Б</p>
+                  <p>МІСЦЕ 4</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="ticket-card__price-row">
+              <span class="ticket-card__icon" aria-hidden="true"><i class="fa-solid fa-money-bill-wave"></i></span>
+              <p>85.00 грн</p>
+            </div>
+
+            <div class="ticket-card__location-row">
+              <span class="ticket-card__icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span>
+              <div>
+                <p>CINEMA+</p>
+                <p>вул. Кінографічна, 5, м. Харків</p>
+              </div>
+            </div>
+
+            <div class="ticket-card__note-row">
+              <span class="ticket-card__icon" aria-hidden="true"><i class="fa-regular fa-file-lines"></i></span>
+              <p>Покажіть цей штрих-код на вході в кінозал</p>
+            </div>
+
+            <div class="ticket-card__dashed-divider" aria-hidden="true"></div>
+
+            <div class="ticket-card__barcode">
+              <img src="source/barcode.png" alt="Barcode">
+            </div>
+
+            <p class="ticket-card__order-number">НОМЕР ЗАМОВЛЕННЯ: 47475752</p>
+          </article>
+
+          <button class="button-light ticket-confirmation-page__download-button" type="button">
+            ЗАВАНТАЖИТИ
+          </button>
+        </div>
+
+        <div class="ticket-confirmation-page__right">
+          <div class="ticket-confirmation-page__message">
+            <h1 id="ticket-confirmation-heading">ДЯКУЄМО ЗА ВАШЕ ЗАМОВЛЕННЯ!</h1>
+            <p>оплата пройшла успішно</p>
+          </div>
+
+          <div class="ticket-confirmation-page__summary">
+            <h2>ДЮНА: ЧАСТИНА ТРЕТЯ (2026)</h2>
+            <p>КІЛЬКІСТЬ: 1</p>
+            <p>ДАТА: 15.04.2026</p>
+            <p>СЕАНС: 13:15</p>
+            <p>РЯД Б, МІСЦЕ 4</p>
+            <p>ВАРТІСТЬ: 85.00 грн</p>
+
+            <p class="ticket-confirmation-page__order-number-right">
+              НОМЕР ЗАМОВЛЕННЯ: 47475752
+            </p>
+          </div>
+
+          <div class="ticket-confirmation-page__secondary-actions">
+            <a href="ReturnPage.html" class="button-outline">ПОВЕРНУТИ КВИТОК</a>
+            <a href="FAQPage.html" class="button-light">FAQ</a>
+          </div>
+
+          <div class="ticket-confirmation-page__primary-action">
+            <a href="index.html" class="button-primary">НА ГОЛОВНУ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-social">
+        <a href="#" class="social-circle" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="#" class="social-circle" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+
+        <a href="#" class="social-circle" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <a href="#" class="social-circle" aria-label="YouTube">
+          <i class="fab fa-youtube"></i>
+        </a>
+      </div>
+
+      <div class="footer-links footer-links-top" aria-label="Main footer navigation">
+        <a href="#">У КІНО</a>
+        <a href="#">СЕАНСИ</a>
+        <a href="#">СКОРО</a>
+      </div>
+
+      <div class="footer-links footer-links-bottom" aria-label="Secondary footer navigation">
+        <a href="FAQPage.html">FAQ</a>
+        <a href="ReturnPage.html">ПОВЕРНЕННЯ</a>
+        <a href="RulesPage.html">ПРАВИЛА</a>
+        <a href="PolicyPage.html">ПОЛІТИКА</a>
+        <a href="ContactsPage.html">КОНТАКТИ</a>
+      </div>
+
+      <div class="footer-copy">
+        <p>ПЗПІпз-24-1 Крашеніннікова Анастасія</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-8TSWiREU2Cq6g47LjJZCv4M+uXvyUM9H1kCuc+xDaLbJFcq75megpYs93FjkqbDU" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

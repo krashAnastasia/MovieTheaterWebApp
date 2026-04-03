@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="source/logo-blue-dark-fav.png">
+  <title>CINEMA+ | Головна</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GzZg2j8bG6D0bABMZOcbao6cQr+HR/0fJsc6HUO4A5OWLxN8A7UxCmgQUWv4mmKF" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar-custom">
+      <a href="index.html" class="navbar-brand">
+        <img src="source/logo-nav.png" alt="CINEMA+ logo" class="navbar-logo">
+      </a>
+
+      <div class="navbar-center">
+        <a href="index.html">У КІНО</a>
+        <a href="#">СЕАНСИ</a>
+        <a href="#">СКОРО</a>
+      </div>
+
+      <div class="navbar-right desktop-nav">
+        <a href="#">24487 БОНУСІВ</a>
+        <a href="#">КАБІНЕТ</a>
+        <a href="indexGuest.html" class="logout-link">ВИЙТИ</a>
+      </div>
+
+      <button class="navbar-burger" id="navbarBurger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" type="button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="index.html">У КІНО</a>
+      <a href="#">СЕАНСИ</a>
+      <a href="#">СКОРО</a>
+      <a href="#">24487 БОНУСІВ</a>
+      <a href="#">КАБІНЕТ</a>
+      <a href="indexGuest.html" class="logout-link">ВИЙТИ</a>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="profile-page">
+      <div class="profile-container">
+        <div class="profile-header">
+          <h1>МІЙ КАБІНЕТ</h1>
+          <span class="bonus-pill">24487 БОНУСІВ</span>
+        </div>
+
+        <div class="profile-top">
+          <div class="profile-info">
+            <div class="avatar-wrapper">
+              <img src="source/profile-photo.png" alt="Profile photo" class="profile-photo" />
+              <button class="icon-btn avatar-edit" aria-label="Edit profile photo">
+                <i class="fa-solid fa-pen"></i>
+              </button>
+            </div>
+
+            <article class="profile-card">
+              <button class="icon-btn card-edit" aria-label="Edit profile info">
+                <i class="fa-solid fa-pen"></i>
+              </button>
+              <h2>Петро Петров</h2>
+              <p class="profile-meta">petrov@gmail.com</p>
+              <p class="profile-meta">+390123456789</p>
+            </article>
+          </div>
+
+          <div class="profile-actions">
+            <button class="pill-btn secondary-btn" type="button">ІСТОРІЯ ПЕРЕГЛЯДІВ</button>
+            <button class="pill-btn secondary-btn" type="button">РЕДАГУВАТИ ПРОФІЛЬ</button>
+          </div>
+        </div>
+
+        <section class="tickets-section">
+          <h2>МОЇ БІЛЕТИ</h2>
+          <div class="profile-tickets-grid">
+            <div class="profile-ticket-card">
+              <div class="profile-ticket-card__poster-wrap">
+                <img src="source/avatar-poster.webp" alt="АВАТАР: ВОГОНЬ І ПОПІЛ (2025)" class="profile-ticket-card__poster">
+                <div class="profile-ticket-card__overlay">
+                  <h3 class="profile-ticket-card__title">АВАТАР: ВОГОНЬ І ПОПІЛ (2025)</h3>
+                  <div class="profile-ticket-card__meta">
+                    <span>10.01.2026</span>
+                    <span>19:45</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="profile-ticket-card__actions">
+                <a href="ReturnPage.html" class="button-light profile-ticket-card__button">ПОВЕРНУТИ</a>
+                <a href="ticketConfirmation.html" class="button-primary profile-ticket-card__button">ДЕТАЛІ</a>
+              </div>
+            </div>
+
+            <div class="profile-ticket-card">
+              <div class="profile-ticket-card__poster-wrap">
+                <img src="source/images.jpeg" alt="ДЮНА: ЧАСТИНА ТРЕТЯ (2026)" class="profile-ticket-card__poster">
+                <div class="profile-ticket-card__overlay">
+                  <h3 class="profile-ticket-card__title">ДЮНА: ЧАСТИНА ТРЕТЯ (2026)</h3>
+                  <div class="profile-ticket-card__meta">
+                    <span>15.04.2026</span>
+                    <span>13:15</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="profile-ticket-card__actions">
+                <a href="ReturnPage.html" class="button-light profile-ticket-card__button">ПОВЕРНУТИ</a>
+                <a href="ticketConfirmation.html" class="button-primary profile-ticket-card__button">ДЕТАЛІ</a>
+              </div>
+            </div>
+
+            <div class="profile-ticket-card">
+              <div class="profile-ticket-card__poster-wrap">
+                <img src="source/it-poster.jpg" alt="ВОНО" class="profile-ticket-card__poster">
+              </div>
+
+              <div class="profile-ticket-card__actions">
+                <a href="ReturnPage.html" class="button-light profile-ticket-card__button">ПОВЕРНУТИ</a>
+                <a href="ticketConfirmation.html" class="button-primary profile-ticket-card__button">ДЕТАЛІ</a>
+              </div>
+            </div>
+
+            <div class="profile-ticket-card">
+              <div class="profile-ticket-card__poster-wrap">
+                <img src="source/str-things-poster.jpg" alt="ДИВНІ ДИВА: ФІНАЛ (2025)" class="profile-ticket-card__poster">
+              </div>
+
+              <div class="profile-ticket-card__actions">
+                <a href="ReturnPage.html" class="button-light profile-ticket-card__button">ПОВЕРНУТИ</a>
+                <a href="ticketConfirmation.html" class="button-primary profile-ticket-card__button">ДЕТАЛІ</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="back-button-wrapper">
+          <a href="index.html" class="btn-back">НА ГОЛОВНУ</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-social">
+        <a href="#" class="social-circle" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="#" class="social-circle" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+
+        <a href="#" class="social-circle" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <a href="#" class="social-circle" aria-label="YouTube">
+          <i class="fab fa-youtube"></i>
+        </a>
+      </div>
+
+      <div class="footer-links footer-links-top" aria-label="Main footer navigation">
+        <a href="index.html">У КІНО</a>
+        <a href="#">СЕАНСИ</a>
+        <a href="#">СКОРО</a>
+      </div>
+
+      <div class="footer-links footer-links-bottom" aria-label="Secondary footer navigation">
+        <a href="FAQPage.html">FAQ</a>
+        <a href="ReturnPage.html">ПОВЕРНЕННЯ</a>
+        <a href="RulesPage.html">ПРАВИЛА</a>
+        <a href="PolicyPage.html">ПОЛІТИКА</a>
+        <a href="ContactsPage.html">КОНТАКТИ</a>
+      </div>
+
+      <div class="footer-copy">
+        <p>ПЗПІпз-24-1 Крашеніннікова Анастасія</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-8TSWiREU2Cq6g47LjJZCv4M+uXvyUM9H1kCuc+xDaLbJFcq75megpYs93FjkqbDU" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

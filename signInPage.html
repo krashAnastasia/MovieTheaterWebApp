@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="source/logo-blue-dark-fav.png">
+  <title>CINEMA+ | Вхід</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GzZg2j8bG6D0bABMZOcbao6cQr+HR/0fJsc6HUO4A5OWLxN8A7UxCmgQUWv4mmKF" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar-custom">
+      <a href="indexGuest.html" class="navbar-brand">
+        <img src="source/logo-nav.png" alt="CINEMA+ logo" class="navbar-logo">
+      </a>
+
+      <div class="navbar-center">
+        <a href="indexGuest.html">У КІНО</a>
+        <a href="#">СЕАНСИ</a>
+        <a href="#">СКОРО</a>
+      </div>
+
+      <div class="navbar-right desktop-nav">
+        <a href="signInPage.html" class="logout-link">ВХІД</a>
+      </div>
+
+      <button class="navbar-burger" id="navbarBurger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" type="button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="indexGuest.html">У КІНО</a>
+      <a href="#">СЕАНСИ</a>
+      <a href="#">СКОРО</a>
+      <a href="signInPage.html" class="logout-link">ВХІД</a>
+    </div>
+  </header>
+
+  <main class="signin-page">
+    <section class="signin-hero">
+      <div class="signin-hero__overlay">
+        <div class="signin-card">
+          <h1 class="signin-card__title">ВХІД ДО ОСОБИСТОГО КАБІНЕТУ</h1>
+
+          <form class="signin-form">
+            <div class="signin-form__field">
+              <input type="email" placeholder="електронна пошта" value="petrov@gmail.com" />
+            </div>
+
+            <div class="signin-form__field">
+              <input type="password" placeholder="пароль" value="password123" />
+            </div>
+
+            <div class="signin-form__actions">
+              <a href="registerForm.html" class="button-dark">РЕЄСТРАЦІЯ</a>
+              <a href="index.html" class="button-primary">УВІЙТИ</a>
+            </div>
+
+            <a href="#" class="signin-form__forgot">ЗАБУЛИ ПАРОЛЬ</a>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-social">
+        <a href="#" class="social-circle" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="#" class="social-circle" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+
+        <a href="#" class="social-circle" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <a href="#" class="social-circle" aria-label="YouTube">
+          <i class="fab fa-youtube"></i>
+        </a>
+      </div>
+
+      <div class="footer-links footer-links-top" aria-label="Main footer navigation">
+        <a href="#">У КІНО</a>
+        <a href="#">СЕАНСИ</a>
+        <a href="#">СКОРО</a>
+      </div>
+
+      <div class="footer-links footer-links-bottom" aria-label="Secondary footer navigation">
+        <a href="FAQPage.html">FAQ</a>
+        <a href="ReturnPage.html">ПОВЕРНЕННЯ</a>
+        <a href="RulesPage.html">ПРАВИЛА</a>
+        <a href="PolicyPage.html">ПОЛІТИКА</a>
+        <a href="ContactsPage.html">КОНТАКТИ</a>
+      </div>
+
+      <div class="footer-copy">
+        <p>ПЗПІпз-24-1 Крашеніннікова Анастасія</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-8TSWiREU2Cq6g47LjJZCv4M+uXvyUM9H1kCuc+xDaLbJFcq75megpYs93FjkqbDU" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
